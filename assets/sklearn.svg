@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="28" viewBox="0 0 130 28" role="img" aria-label="scikit-learn">
+  <title>scikit-learn</title>
+  <rect width="130" height="28" rx="3" fill="#AE4F19"/>
+  <g transform="translate(8 5) scale(.75)"><circle cx="7" cy="13" r="6.8" fill="#96DBF2"/><ellipse cx="15" cy="10" rx="8.7" ry="6.7" transform="rotate(-41 15 10)" fill="#FFBA4C"/><path d="M6 17c3-10 5 2 11-11" fill="none" stroke="#542C15" stroke-width="1.7" stroke-linecap="round"/></g>
+  <text x="77" y="18.1" fill="#fff" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-weight="700" font-size="10.6" letter-spacing=".85" text-anchor="middle">SCIKIT-LEARN</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="28" viewBox="0 0 210 28" role="img" aria-label="Sentence Transformers">
+  <title>Sentence Transformers</title>
+  <rect width="210" height="28" rx="3" fill="#62378E"/>
+  <g transform="translate(8 5) scale(.75)"><path d="M3 4H8M3 12H8M3 20H8M16 4h5M16 12h5M16 20h5M8 4l8 8-8 8M16 4l-8 8 8 8" fill="none" stroke="#DFC9FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><circle cx="7" cy="4" r="2.15" fill="#fff"/><circle cx="17" cy="4" r="2.15" fill="#FFD373"/><circle cx="7" cy="12" r="2.15" fill="#fff"/><circle cx="17" cy="12" r="2.15" fill="#FFD373"/><circle cx="7" cy="20" r="2.15" fill="#fff"/><circle cx="17" cy="20" r="2.15" fill="#FFD373"/></g>
+  <text x="117" y="18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".65" text-anchor="middle" fill="white">SENTENCE TRANSFORMERS</text>
+</svg>

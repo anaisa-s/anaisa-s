@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="28" viewBox="0 0 101 28" role="img" aria-label="XGBoost">
+  <title>XGBoost</title>
+  <rect width="101" height="28" rx="3" fill="#A14D23"/>
+  <g transform="translate(8 5) scale(.75)"><path d="M2 20 20 3M5 5l15 15M12 3h8v8" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><path d="M2 13l9-10M12 21l8-8" fill="none" stroke="#FFE7AA" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"/></g>
+  <text x="62.5" y="18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".65" text-anchor="middle" fill="white">XGBOOST</text>
+</svg>

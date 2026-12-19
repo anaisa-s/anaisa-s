@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="145" height="28" viewBox="0 0 145 28" role="img" aria-label="Google Trends">
+  <title>Google Trends</title>
+  <rect width="145" height="28" rx="3" fill="#2858AA"/>
+  <g transform="translate(8 5) scale(.75)"><path d="M3 17l6-6 4 4 8-10m-6 0h6v6" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.45"/><circle cx="3" cy="17" r="2.1" fill="#FFC13B"/><circle cx="9" cy="11" r="2.1" fill="#FF786A"/><circle cx="13" cy="15" r="2.1" fill="#90F5BF"/></g>
+  <text x="84.5" y="18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".65" text-anchor="middle" fill="white">GOOGLE TRENDS</text>
+</svg>

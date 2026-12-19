@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="28" viewBox="0 0 102 28" role="img" aria-label="BERTopic">
+  <title>BERTopic</title>
+  <rect width="102" height="28" rx="3" fill="#454281"/>
+  <g transform="translate(8 5) scale(.75)"><path d="M5 5l6 7 8-5M11 12l-5 7m5-7 8 7" fill="none" stroke="#D3E5FD" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/><circle cx="5" cy="5" r="3" fill="#fff"/><circle cx="19" cy="7" r="3" fill="#FFD079"/><circle cx="6" cy="19" r="3" fill="#98FFD1"/><circle cx="19" cy="19" r="3" fill="#fff"/><circle cx="11" cy="12" r="3.8" fill="#E7B5FD"/></g>
+  <text x="63" y="18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".65" text-anchor="middle" fill="white">BERTOPIC</text>
+</svg>

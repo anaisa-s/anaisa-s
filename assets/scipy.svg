@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="78" height="28" viewBox="0 0 78 28" role="img" aria-label="SciPy">
+  <title>SciPy</title>
+  <rect width="78" height="28" rx="3" fill="#12669E"/>
+  <g transform="translate(8 5) scale(.75)"><path d="M12 2A10 10 0 1 1 11.99 2M8 16c-6-6 14-1 8-8M6 6c3-4 13 13 14 12" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"/><circle cx="11" cy="10" r="1.8" fill="#78ECFF"/></g>
+  <text x="51" y="18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".65" text-anchor="middle" fill="white">SCIPY</text>
+</svg>

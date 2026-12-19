@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="156" viewBox="0 0 640 156" role="img" aria-label="Sales shortfall vs. similar stores">
+  <title>Sales shortfall vs. similar stores</title>
+  <desc>Sales were 21.36% below peers overall and 24.66% below peers on Saturdays.</desc>
+  <rect width="640" height="156" rx="10" fill="#101F36"/>
+  <g font-family="DejaVu Sans, Verdana, Arial, sans-serif">
+    <text x="22" y="32" font-size="17" font-weight="700" fill="#F4F8FF" >Sales shortfall vs. similar stores</text>
+    <path d="M452 52v82" stroke="#364963"/>
+    <text x="22" y="76" font-size="15.2" font-weight="500" fill="#CFDBF1" >Overall</text>
+    <rect x="137" y="63" width="174.084" height="16" rx="3" fill="#9BAFCC"/>
+    <text x="429" y="77" font-size="17" font-weight="700" fill="#CFDBF1" text-anchor="end">21.36%</text>
+    <text x="22" y="118" font-size="15.2" font-weight="700" fill="#fff" >Saturdays</text>
+    <rect x="137" y="105" width="200.979" height="16" rx="3" fill="#4AE1CB"/>
+    <text x="429" y="119" font-size="17" font-weight="700" fill="#65EAD7" text-anchor="end">24.66%</text>
+    <text x="545" y="86" font-size="26" font-weight="700" fill="#65EAD7" text-anchor="middle">+3.30 pp</text>
+    <text x="545" y="112" font-size="14" font-weight="500" fill="#EBF2FF" text-anchor="middle">on Saturdays</text>
+  </g>
+</svg>

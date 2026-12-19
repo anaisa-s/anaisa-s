@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="28" viewBox="0 0 79 28" role="img" aria-label="Excel">
+  <title>Excel</title>
+  <rect width="79" height="28" rx="3" fill="#087748"/>
+  <g transform="translate(8 5) scale(.75)"><rect x="8" y="2" width="14" height="20" rx="1.5" fill="#c6fce0"/><path stroke="#087748" stroke-width="1" d="M15 2v20M8 7h14M8 12h14M8 17h14"/><rect x="1" y="5" width="14" height="14" rx="1.8" fill="#045831"/><path stroke="#fff" stroke-width="2.1" d="M5 8l6 8M11 8l-6 8"/></g>
+  <text x="51.5" y="18.1" fill="#fff" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-weight="700" font-size="10.6" letter-spacing=".85" text-anchor="middle">EXCEL</text>
+</svg>

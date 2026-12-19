@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="28" viewBox="0 0 99 28" role="img" aria-label="Tableau">
+  <title>Tableau</title>
+  <rect width="99" height="28" rx="3" fill="#173E68"/>
+  <g transform="translate(8 5) scale(.75)"><path d="M10 3h4M12 1v4" stroke-width="1.55" stroke="#ffb752"/><path d="M10 21h4M12 19v4" stroke-width="1.55" stroke="#f3a043"/><path d="M1 12h4M3 10v4" stroke-width="1.55" stroke="#8cecfe"/><path d="M19 12h4M21 10v4" stroke-width="1.55" stroke="#e76947"/><path d="M2 5h6M5 2v6" stroke-width="1.9" stroke="#9bdefb"/><path d="M16 5h6M19 2v6" stroke-width="1.9" stroke="#f58968"/><path d="M2 19h6M5 16v6" stroke-width="1.9" stroke="#ffc252"/><path d="M16 19h6M19 16v6" stroke-width="1.9" stroke="#91d1ef"/><path d="M8 12h8M12 8v8" stroke-width="1.9" stroke="#fff"/></g>
+  <text x="61.5" y="18.1" fill="#fff" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-weight="700" font-size="10.6" letter-spacing=".85" text-anchor="middle">TABLEAU</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="28" viewBox="0 0 86 28" role="img" aria-label="NumPy">
+  <title>NumPy</title>
+  <rect width="86" height="28" rx="3" fill="#154B75"/>
+  <g transform="translate(8 5) scale(.75)"><path d="M12 1L22 6.4 12 12 2 6.4Z" fill="#6ED7F9"/><path d="M2 8l9 5v10l-9-5z" fill="#fff"/><path d="M22 8l-9 5v10l9-5z" fill="#92E7FC"/><path d="M7 4L17 9.5V21M17 4L6.5 9.5V21M2 13l10 5 10-5" fill="none" stroke="#154B75" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/></g>
+  <text x="55" y="18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".65" text-anchor="middle" fill="white">NUMPY</text>
+</svg>

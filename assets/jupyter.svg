@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="28" viewBox="0 0 166 28" role="img" aria-label="Jupyter Notebook">
+  <title>Jupyter Notebook</title>
+  <rect width="166" height="28" rx="3" fill="#343B48"/>
+  <g transform="translate(8 5) scale(.75)"><path d="M2 9C5 1 19 1 22 9M2 15c3 8 17 8 20 0" fill="none" stroke="#FF9A41" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3"/><circle cx="4" cy="3" r="1.7" fill="#fff"/><circle cx="19" cy="21" r="1.6" fill="#fff"/><circle cx="21" cy="3" r="1.2" fill="#fff"/></g>
+  <text x="95" y="18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".65" text-anchor="middle" fill="white">JUPYTER NOTEBOOK</text>
+</svg>

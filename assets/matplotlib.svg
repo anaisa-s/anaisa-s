@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="28" viewBox="0 0 118 28" role="img" aria-label="Matplotlib">
+  <title>Matplotlib</title>
+  <rect width="118" height="28" rx="3" fill="#375B7B"/>
+  <g transform="translate(8 5) scale(.75)"><circle cx="12" cy="12" r="10.6" fill="#E8F8FF"/><path d="M12 12V2A10 10 0 0 1 21 8Z" fill="#FFA344"/><path d="M12 12L4 6A10 10 0 0 0 3 16Z" fill="#38B0CE"/><path d="M12 12L20 18A10 10 0 0 1 10 22Z" fill="#326885"/><path d="M12 2v20M2 12h20M5 5l14 14M5 19 19 5" fill="none" stroke="#345172" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.85"/></g>
+  <text x="71" y="18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".65" text-anchor="middle" fill="white">MATPLOTLIB</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="28" viewBox="0 0 92 28" role="img" aria-label="pandas">
+  <title>pandas</title>
+  <rect width="92" height="28" rx="3" fill="#322263"/>
+  <g transform="translate(8 5) scale(.75)"><path stroke="white" stroke-width="3.2" d="M3.5 5v12M9 1v6M9 12v7M15 5v7M15 17v6M20.5 7v12"/><path stroke="#F3CA51" stroke-width="3.2" d="M9 8.5v2"/><path stroke="#FF71A6" stroke-width="3.2" d="M15 13.5v2"/></g>
+  <text x="58" y="18.1" fill="#fff" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-weight="700" font-size="10.6" letter-spacing=".85" text-anchor="middle">PANDAS</text>
+</svg>
